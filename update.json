@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "3.8.0",
-  "publishedAt": "2026-12-21T22:15:04+08:00",
+  "publishedAt": "2026-12-21T22:51:53+08:00",
   "channel": "stable",
   "minVersion": "3.7.0",
   "notes": [
@@ -12,12 +12,13 @@
     "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；3.8 不再接受旧版不绑机授权。换电脑或重装系统需重新申请。",
     "**界面阅读与工作流优化**：重做「本期重点发现」卡片、标签检索/单局筛选、采集页对局审查与缺失值审查；优化大场列表、总览、选手执行结论、跨场分析分区切换、同分路对比、每日装备页与教练档案；升级赛后笔记工作区（搜索/置顶/模板/标签/复制/字数）。",
     "**教练档案分析细化**：增加胜率与近 5 场战绩、教练自身蓝红方样本、教练自身禁用榜与本队常用英雄命中率、教练自身英雄池及集中度、全样本分路对位差值、可复核的教练风格判断；样本不足时明确提示。顶部新增「本教练速读」。",
+    "**赛后笔记排版**：日期徽章改为横向「11月25日 + 年份」，短笔记不再保留空白顶栏，日期/正文/操作更紧凑。",
     "**防破解加固**：`license.py`、`entitlement.py`、`update_client.py`、`license_api.py` 改为 Cython 原生编译（`.pyd`），发布包不再携带对应 `.pyc`；发布包仍不含源码。"
   ],
   "patch": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/patch-3.8.0.zip",
-    "sha256": "f0a93e42361d15ed9999fd1eb0eb253a3b616a623d6656995657d42e8ef5287a",
-    "size": 60982905,
+    "sha256": "b489e61844a309aabbda3d1154245c2caf627e41886b7c2d5ecc8f41111d5f30",
+    "size": 60983310,
     "files": [
       {
         "path": "AI-USAGE-NOTICE.txt",
@@ -116,17 +117,17 @@
       },
       {
         "path": "clean_bundle.part01",
-        "sha256": "6ef057f819a119d02b17b36710add43fd610dc2da4a1802d9da880baf223dc03",
+        "sha256": "66f62702f2193eee534856550966b34f8d512faade9188e88b607293cdc19069",
         "size": 41943040
       },
       {
         "path": "clean_bundle.part02",
-        "sha256": "c8b19720e5f2ba806944f697b1b32fbd74e8536930907ef53894635764ef3526",
-        "size": 16185248
+        "sha256": "cb3deb6adcb23d264f84c44d8d41f029d6ecfd232852417accfd273fdeaf173f",
+        "size": 16185402
       },
       {
         "path": "clean_request.json",
-        "sha256": "f44eef4b22c91b7667880c4e4a8b1266dafeb2edef5253cdc076bf5c9e08f57e",
+        "sha256": "622412b2df237109c0ccaa7f70fa5303529e59d6ba47e54d41aca02a84e15205",
         "size": 528
       },
       {
@@ -726,13 +727,13 @@
       },
       {
         "path": "v3/public/match-notes.css",
-        "sha256": "ddfc7706b8f5e354f3ae2fc32e203d189b3d31f4d5cc5a5d4881dc9dc22029bb",
-        "size": 43940
+        "sha256": "152ff0461e1edb54d0806d51c0094a11d59a4554dd2f6e540467f4d694bb1622",
+        "size": 44311
       },
       {
         "path": "v3/public/match-notes.js",
-        "sha256": "f2a762dffb93aefb9488f182110bb9e7f27d13564a2200d0cc6040d2d6cf0f2f",
-        "size": 67910
+        "sha256": "2e4d8488d4d3abb219961217323d575011f7f7f94ca20e443a0e53af90672aef",
+        "size": 68087
       },
       {
         "path": "v3/public/match-summary.css",
@@ -1073,12 +1074,12 @@
       "workspace_store.py"
     ]
   },
-  "signature": "o0f9Tp9QphHiczt615rq7GYv6fPsCkM+ubaGpW7K0gAAKHvAGW32mVWomVHENhoqDJEDZGU5BP+QedQYuPM9NUBilZT5Ih+eiLNUSjAKZqXrLtRGJwTvSj/5YmRRTjgh7lZxMzPROep4tRA1Pd3QGQ7r/LBWANypWyUn2V1zgQQt2U5GVFvYJwV3jRVBwTwSqEVD0yT/USaa0MiuZ1ExEo3RpnN0WsVoDSIIsK2FWKPLVE7kIQTxj4TEVu/QiQqFVe4XLFoS5acCn/mWcJGaNszJ26yhn5EsvsJQn5rXgSlE46XAX/F2n7b7YnneND/xHCGLfpbvJecVSHA8FZ/nhA==",
+  "signature": "n0ShL40DlfeyEYJMA6BKvYp5spSsl8Ow6jjjxDyfr0P9IugPiEnkPhaiMO59hJ3EBJfPNiQqfi425uekqlXNvVsSjxJvDca3/pdofW95Am5NnQpAcPyLYGdOEsYXsGcOgwzNaOs1y0HDmtcEeCIqtSks7x77LBO7SlkTmuSsg6b5FVoEAlmFQj+n0HtYhhVkQ1a3nmRAH/v0yANLCLljPwvgSbMSM+T0XYnfP8qNt/wDRJ74Ts9lglFk3aNcWJ+7RVMBaUZ3t+QZbo+isaJrtClF65CYrJJgiMxrbodvFF0vVZN+vXJg2EuXEOkswTCpTSo6/zt09MLP7K7pH3damg==",
   "releaseName": "3.8.0：桌面客户端",
   "releaseDate": "2026-12-19",
   "full": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/KPL-Scrim-Lab-3.8.0-full.zip",
-    "sha256": "0757f8a2ea7dcf552bf603a5797db41930fe0ab45704e7e17daeb13503cc6e1a",
-    "size": 195489436
+    "sha256": "4a0fcadb223a86cb8dc50f0964db4ad639563b0ab8ac16fd0b00594e95c8dd99",
+    "size": 195489693
   }
 }
