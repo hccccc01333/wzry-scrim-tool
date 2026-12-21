@@ -15,7 +15,7 @@
     "**防破解加固**：`license.py`、`entitlement.py`、`update_client.py`、`license_api.py` 改为 Cython 原生编译（`.pyd`），发布包不再携带对应 `.pyc`；发布包仍不含源码。"
   ],
   "patch": {
-    "url": "patch-3.8.0.zip",
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/patch-3.8.0.zip",
     "sha256": "f0a93e42361d15ed9999fd1eb0eb253a3b616a623d6656995657d42e8ef5287a",
     "size": 60982905,
     "files": [
@@ -1073,11 +1073,11 @@
       "workspace_store.py"
     ]
   },
-  "signature": "qm8gUa+fz7X3o+YKa9+71R/mNJFeYQsVChHuNtjDQuL0qpfh9gbE7SuqqfxxQJwikMkXY28FzVvPxo4xsXAnneqJwFfOUG8zgCSy4kjyll/UbTB6TYCuXLTCM3Mtm7e2fC3Y5OVpfMKxk74CsdoOa8KAsA5Fh+VUjnjhRFeS4g/As+YOVHEq0vwwxiEq3V43zqG85/SUJJdSwhCcCcFQcC7SegVmQoWmphXStWaRJLfJ+MxZprJ4HUXkdrKyboz1e3kfa3oiTg+nWzFH+/62QXqkSix17xCyMTEPR77/bTxr1ML+WlkgS9jMfKTtX591OO41RcGz7hBZ4eQ+JYvwAQ==",
+  "signature": "o0f9Tp9QphHiczt615rq7GYv6fPsCkM+ubaGpW7K0gAAKHvAGW32mVWomVHENhoqDJEDZGU5BP+QedQYuPM9NUBilZT5Ih+eiLNUSjAKZqXrLtRGJwTvSj/5YmRRTjgh7lZxMzPROep4tRA1Pd3QGQ7r/LBWANypWyUn2V1zgQQt2U5GVFvYJwV3jRVBwTwSqEVD0yT/USaa0MiuZ1ExEo3RpnN0WsVoDSIIsK2FWKPLVE7kIQTxj4TEVu/QiQqFVe4XLFoS5acCn/mWcJGaNszJ26yhn5EsvsJQn5rXgSlE46XAX/F2n7b7YnneND/xHCGLfpbvJecVSHA8FZ/nhA==",
   "releaseName": "3.8.0：桌面客户端",
   "releaseDate": "2026-12-19",
   "full": {
-    "url": "KPL-Scrim-Lab-3.8.0-full.zip",
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/KPL-Scrim-Lab-3.8.0-full.zip",
     "sha256": "0757f8a2ea7dcf552bf603a5797db41930fe0ab45704e7e17daeb13503cc6e1a",
     "size": 195489436
   }
