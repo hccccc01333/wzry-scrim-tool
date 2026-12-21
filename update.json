@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "3.8.0",
-  "publishedAt": "2026-12-21T19:19:55+08:00",
+  "publishedAt": "2026-12-21T21:13:46+08:00",
   "channel": "stable",
   "minVersion": "3.7.0",
   "notes": [
@@ -9,12 +9,14 @@
     "**桌面客户端窗口**：双击桌面快捷方式，在同一套工作台的独立窗口中打开；页面和功能与浏览器工作台完全一致。",
     "**买断价与试用政策**：买断标准价 ¥599/台，仅授权购买时版本；不包含后续新版本、新功能、定制开发、适配或持续维护。3.8.0 安装版从安装日期起提供 7 天免费试用，每台电脑一次，期满自动只读，购买或导入授权后恢复写入。",
     "**授权领取方式**：通过作者指定渠道（如闲鱼）付款后，提供队名与本机申请码，由作者人工签发授权文件或授权串。",
-    "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；3.8 不再接受旧版不绑机授权。换电脑或重装系统需重新申请。"
+    "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；3.8 不再接受旧版不绑机授权。换电脑或重装系统需重新申请。",
+    "**界面阅读与工作流优化**：重做「本期重点发现」卡片、标签检索/单局筛选、采集页对局审查与缺失值审查；优化大场列表、总览、选手执行结论、跨场分析分区切换、同分路对比、每日装备页与教练档案；升级赛后笔记工作区（搜索/置顶/模板/标签/复制/字数）。",
+    "**防破解加固**：`license.py`、`entitlement.py`、`update_client.py`、`license_api.py` 改为 Cython 原生编译（`.pyd`），发布包不再携带对应 `.pyc`；发布包仍不含源码。"
   ],
   "patch": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/patch-3.8.0.zip",
-    "sha256": "66dbeb38236f6bf85b7aeae99d8940a0537c761241c977adb20618db0365ea52",
-    "size": 60159390,
+    "sha256": "f8da29a1321eaa9b198c260b8ca4e9294124677b9c53358f6c77d5d70e77aaf2",
+    "size": 60957625,
     "files": [
       {
         "path": "AI-USAGE-NOTICE.txt",
@@ -73,13 +75,13 @@
       },
       {
         "path": "announcement.pyc",
-        "sha256": "a1ccc48a50210f138c73e56382dfeb09b5fc25745668d9a9275f18266e88c760",
-        "size": 8563
+        "sha256": "c08d29ce24f8c5dde7258ba32237fc1aa711050ea9490313b81bca0e05002bfa",
+        "size": 8540
       },
       {
         "path": "announcement.pyc.keep",
-        "sha256": "a1ccc48a50210f138c73e56382dfeb09b5fc25745668d9a9275f18266e88c760",
-        "size": 8563
+        "sha256": "c08d29ce24f8c5dde7258ba32237fc1aa711050ea9490313b81bca0e05002bfa",
+        "size": 8540
       },
       {
         "path": "bp_facts.pyc",
@@ -113,17 +115,17 @@
       },
       {
         "path": "clean_bundle.part01",
-        "sha256": "6c4314fdbb9817c3a384c5faa6832d2f6fbcfc6d537a30489c195bf99675745f",
+        "sha256": "be2859af681dbd2cf2305dc5e4df3e28a4cbb092087cc65e487703c6a56fff7a",
         "size": 41943040
       },
       {
         "path": "clean_bundle.part02",
-        "sha256": "4d1d6e03bfd68225dfcccd6069b1d17fdaf5d0f79025dac2eb43878c1acd4311",
-        "size": 15749416
+        "sha256": "0e11e954d9d30fd8845d54be47e64108b80258beea2ac7d32efa87221636ef5d",
+        "size": 16172756
       },
       {
         "path": "clean_request.json",
-        "sha256": "581d37c4517e41839509135d137b3edd98628fc45178c372011524b1e7fe3e9b",
+        "sha256": "754cc9c006c7e5e28cb3a1885244268e2da63f01925bbbc48db122c8fba13538",
         "size": 528
       },
       {
@@ -197,14 +199,9 @@
         "size": 99585
       },
       {
-        "path": "entitlement.pyc",
-        "sha256": "6b76e37a2e4cd50599a1263409ee5c320ac691481cbe9e4fb814e48be2d8e30f",
-        "size": 2516
-      },
-      {
-        "path": "entitlement.pyc.keep",
-        "sha256": "6b76e37a2e4cd50599a1263409ee5c320ac691481cbe9e4fb814e48be2d8e30f",
-        "size": 2516
+        "path": "entitlement.pyd",
+        "sha256": "513ebb822be9cf9fb0ac43bd29c51a186ae20e6978466c68b6a614a0b1b6283f",
+        "size": 41984
       },
       {
         "path": "grade_rules.pyc",
@@ -282,24 +279,14 @@
         "size": 22705
       },
       {
-        "path": "license.pyc",
-        "sha256": "62d64a9c03836a7bc8e382418764da8ad3fd0922d6915491656377a782a8427c",
-        "size": 53056
+        "path": "license.pyd",
+        "sha256": "13a49e5ecac527c8815c54634a7f0fad487193fafa665c20aa0e83bca30a94a3",
+        "size": 441856
       },
       {
-        "path": "license.pyc.keep",
-        "sha256": "62d64a9c03836a7bc8e382418764da8ad3fd0922d6915491656377a782a8427c",
-        "size": 53056
-      },
-      {
-        "path": "license_api.pyc",
-        "sha256": "3400c05683f8991ca3be3c96719eecbc69bf040015e0b36bd0ec06008f4992d0",
-        "size": 8144
-      },
-      {
-        "path": "license_api.pyc.keep",
-        "sha256": "3400c05683f8991ca3be3c96719eecbc69bf040015e0b36bd0ec06008f4992d0",
-        "size": 8144
+        "path": "license_api.pyd",
+        "sha256": "ce7dd43a0e299cfa40e0e91bbaee47c9d7f51183121d00b824258d5061ab97be",
+        "size": 139776
       },
       {
         "path": "license_ledger.pyc",
@@ -413,13 +400,13 @@
       },
       {
         "path": "scripts/make_release.pyc",
-        "sha256": "64a624cb442c2b86db70bed8a70d31486d281665dfdbbd34a04711d53c9ccb45",
-        "size": 83821
+        "sha256": "eedf9d122a1ef136828bea4af558e5d2caf9b57131030e03ac2e86c5536bab21",
+        "size": 95264
       },
       {
         "path": "scripts/make_release.pyc.keep",
-        "sha256": "64a624cb442c2b86db70bed8a70d31486d281665dfdbbd34a04711d53c9ccb45",
-        "size": 83821
+        "sha256": "eedf9d122a1ef136828bea4af558e5d2caf9b57131030e03ac2e86c5536bab21",
+        "size": 95264
       },
       {
         "path": "scripts/sync_new_heroes.pyc",
@@ -497,14 +484,9 @@
         "size": 18757
       },
       {
-        "path": "update_client.pyc",
-        "sha256": "766bcaea2f3fe4149642550ed79679b512fd14e91b384aa4ca6b69dce00cda1b",
-        "size": 30851
-      },
-      {
-        "path": "update_client.pyc.keep",
-        "sha256": "766bcaea2f3fe4149642550ed79679b512fd14e91b384aa4ca6b69dce00cda1b",
-        "size": 30851
+        "path": "update_client.pyd",
+        "sha256": "73bf7d89f2cabfb16a83ad56591275ad154437d550e70837d0aa89400d065256",
+        "size": 347136
       },
       {
         "path": "updater.py",
@@ -513,13 +495,13 @@
       },
       {
         "path": "updater.pyc",
-        "sha256": "63e1f83aab18ef5915c5ae0fe95f88c65b22d5106f38f5d04e6a84b35687b34e",
-        "size": 82829
+        "sha256": "4b68d153bbab659570cf936c13a25779ee8309f691f0626e64f8c8d6bb37af47",
+        "size": 82843
       },
       {
         "path": "updater.pyc.keep",
-        "sha256": "63e1f83aab18ef5915c5ae0fe95f88c65b22d5106f38f5d04e6a84b35687b34e",
-        "size": 82829
+        "sha256": "4b68d153bbab659570cf936c13a25779ee8309f691f0626e64f8c8d6bb37af47",
+        "size": 82843
       },
       {
         "path": "v3/deep_analysis.pyc",
@@ -533,33 +515,33 @@
       },
       {
         "path": "v3/public/app.js",
-        "sha256": "47a1ac3f71afe43f58ea6b62abdeff4c0713a9695489b13dd6f04b0fb135da14",
-        "size": 330204
+        "sha256": "13b2e026d3f7a75abe6eea7b94ac4193ca78c7848f0c7fed80bea7d3f05a4716",
+        "size": 331980
       },
       {
         "path": "v3/public/archive-ledger.css",
-        "sha256": "1105bd82db3177e9479d13088227eb41de58ba1788907b185e1c52a9579e7fe4",
-        "size": 37796
+        "sha256": "4ccb38150da1b19226e67d3646d24b5bb6dc7d7f028b7588cf1c6d6c4162d605",
+        "size": 39794
       },
       {
         "path": "v3/public/biggame-insight.js",
-        "sha256": "280d335574cec5d65ff9bb535a226b7d123ecf76a05074b514daeb0a0f2714ac",
-        "size": 116133
+        "sha256": "ec75ccbffb8f67cdfb5ef20f596c4e3c62c37e641312a16bbf21fae4fe5f9ab3",
+        "size": 116738
       },
       {
         "path": "v3/public/biggame-list-ui.css",
-        "sha256": "b2a3d5a7228887574ac944cc5124b6edf2dc9235f5415eb533e4c9ff2edc1701",
-        "size": 11452
+        "sha256": "ff6af55c5691a2bc50af2e940f0e5af2c3afa80ecffbf10f19599e16bc42228a",
+        "size": 12858
       },
       {
         "path": "v3/public/biggame-overview.css",
-        "sha256": "06053d1f908d1f71c3cf5e991f9d15851f0b43e3bbd1da725cc48d21b2fbab7a",
-        "size": 17331
+        "sha256": "ea1723133cd653632230fe432ffcbc4b45b607c657cb6aa61b8da6f245acd70a",
+        "size": 32307
       },
       {
         "path": "v3/public/biggame-page.js",
-        "sha256": "3e5ea72450dc992be2c115c66a7b401e527fea5723b9391e53a9a2c8b3ffcb83",
-        "size": 52865
+        "sha256": "cd0680779419d3530d5a5a2f8c2f935615d0b77f0b1d7d36f4c95ec69efd60d1",
+        "size": 61553
       },
       {
         "path": "v3/public/biggame.css",
@@ -583,13 +565,13 @@
       },
       {
         "path": "v3/public/capture-page.js",
-        "sha256": "48f7f67fbbbef89b44db35b0055f19f14e1eb14b9fed264f6559387275a7ebcb",
-        "size": 140128
+        "sha256": "f0051bfd4d3b61860e6167e04bacce5a2f68ad3a3af88c57349fde06747ca25f",
+        "size": 141259
       },
       {
         "path": "v3/public/coach-viz.js",
-        "sha256": "625f2d9403baf0b67902bef6e7d21e139a9ddcbb755be59c1032e449abe9cb34",
-        "size": 33519
+        "sha256": "a1e0220f466779bad412beba95e64ffa4eb21814fe5172d77af81b452b57f35f",
+        "size": 38754
       },
       {
         "path": "v3/public/combo-pool.css",
@@ -618,8 +600,8 @@
       },
       {
         "path": "v3/public/cross-page.js",
-        "sha256": "fee0a0434cf2e681087105e8a8e4efc565e524a3887bb035d4fb903db25d80a5",
-        "size": 129567
+        "sha256": "7c58e7c0563a951af990ceb508c78ae3f5cc05785e8e6b173f6d40d9c2e8caab",
+        "size": 130058
       },
       {
         "path": "v3/public/cross-viz.js",
@@ -628,8 +610,8 @@
       },
       {
         "path": "v3/public/cross.css",
-        "sha256": "780c7647e049d683f2ccd3f0fd65c48b4e675dc364a85c132e4b3de5449c83c6",
-        "size": 118143
+        "sha256": "eb56a5744facb3fda425c8e90e5a005e626381e66bc43d2126b9e20b2b9d0b8d",
+        "size": 119303
       },
       {
         "path": "v3/public/datapack-page.js",
@@ -668,8 +650,8 @@
       },
       {
         "path": "v3/public/equipment.js",
-        "sha256": "146c2c16a7bda6492f7f7fe2ba3ab683cbe1ea4feeb77ea046fe5db4c6f846a6",
-        "size": 9175
+        "sha256": "0a5f24ee3a36a71e989699b431e56427bc7b1c144f80fe161b3743c8d5c63a6a",
+        "size": 11496
       },
       {
         "path": "v3/public/feature-sections.js",
@@ -703,13 +685,13 @@
       },
       {
         "path": "v3/public/index.html",
-        "sha256": "34de26d24412dd0005311e32b0d957dcbd3967d155505ae764ec4eb51a297e98",
-        "size": 6497
+        "sha256": "dda508243274bcb9dfa73bdedc3e470d5d164d4f51d442413ba80edd712da323",
+        "size": 6485
       },
       {
         "path": "v3/public/interface.css",
-        "sha256": "bc9ff5ec998f9ac9856d4581f976b467a157c12eb28a4a26417afc91f2edf22a",
-        "size": 10978
+        "sha256": "64de2a540a4d92eccc2ebfc224190f44ebbf3fc69fdc92debfeb3813d1884e0a",
+        "size": 10981
       },
       {
         "path": "v3/public/lane-metrics.css",
@@ -742,9 +724,14 @@
         "size": 177007
       },
       {
+        "path": "v3/public/match-notes.css",
+        "sha256": "ddfc7706b8f5e354f3ae2fc32e203d189b3d31f4d5cc5a5d4881dc9dc22029bb",
+        "size": 43940
+      },
+      {
         "path": "v3/public/match-notes.js",
-        "sha256": "1761d61e2f12f14d23f7dcdef63984ec6f7d64fbce7a5ce2762af39416aa0fa5",
-        "size": 33360
+        "sha256": "f2a762dffb93aefb9488f182110bb9e7f27d13564a2200d0cc6040d2d6cf0f2f",
+        "size": 67910
       },
       {
         "path": "v3/public/match-summary.css",
@@ -808,8 +795,8 @@
       },
       {
         "path": "v3/public/period-brief.js",
-        "sha256": "8ecd88973d5f0cf0043a4e485a7b9080c62192844c410adcad1cdc3e00c735ae",
-        "size": 118707
+        "sha256": "e0ab8fe137ea538119ec45554bbf3dee5a3fcd64c49b9bcc7076c16c6cf22696",
+        "size": 122996
       },
       {
         "path": "v3/public/platinum-ds.css",
@@ -833,13 +820,13 @@
       },
       {
         "path": "v3/public/player-detail-refined.css",
-        "sha256": "5926e3903ef1313666943fc4ca8ce4c15f84603c6970d4e8b848f2d099f3a6c4",
-        "size": 27122
+        "sha256": "bcea8779c71e38851cfa6e36d0c2bbf3c43f3c830939fe70aa82293bbe565c8a",
+        "size": 53459
       },
       {
         "path": "v3/public/player-detail.js",
-        "sha256": "816f32dfc5d085b862c51c4470f0b2bbbc2b004f5f342f3f4f6c9602733dd681",
-        "size": 83969
+        "sha256": "5a34e785835e5062dd7f2ce7970b87813d56e434578767aba2e00a5a1e55fd03",
+        "size": 97560
       },
       {
         "path": "v3/public/players-page.js",
@@ -863,8 +850,8 @@
       },
       {
         "path": "v3/public/review-update.css",
-        "sha256": "0ed3394eca91b2466af2ad50693f20a2934d78ce875cc88c3ca323c6968973de",
-        "size": 6800
+        "sha256": "380fcba8a3255e64bf10f7bd517acab345b1aef4701b756dc0813a330c94215c",
+        "size": 32422
       },
       {
         "path": "v3/public/route-styles.js",
@@ -1044,6 +1031,8 @@
       "datasource_graph.py",
       "depth_api.py",
       "entitlement.py",
+      "entitlement.pyc",
+      "entitlement.pyc.keep",
       "grade_rules.py",
       "hero_archetypes.py",
       "hero_tags_store.py",
@@ -1051,7 +1040,11 @@
       "identity_service.py",
       "lane_resolver.py",
       "license.py",
+      "license.pyc",
+      "license.pyc.keep",
       "license_api.py",
+      "license_api.pyc",
+      "license_api.pyc.keep",
       "license_ledger.py",
       "lineup_tags.py",
       "match_facts.py",
@@ -1071,18 +1064,20 @@
       "tools/camp_client.py",
       "tools/camp_sync.py",
       "update_client.py",
+      "update_client.pyc",
+      "update_client.pyc.keep",
       "v3/deep_analysis.py",
       "v3/serve.py",
       "workbench_api.py",
       "workspace_store.py"
     ]
   },
-  "signature": "aWlkarubx3d1dn7tLCX6lkF3RHw5h8bUfTqLSUEdfN7MGq6heq4hMY2x4RfqAPcsC4zU6QBDBEDDn8QLf9vvTDiQxAB5N9+uU9fxVwvdlGlZoLjDUoLiQ2Lq3cC8YFL5GHIilKeiMUGURVOeckNfdmpLrlg1arQI0nLGFnoXkntfoa35yt1Nzcg7HV3r3cT7QHeVhHNVJ2VTupKN3PEFWSEDH0HKK6D2fl17wNj6YqCFqUBH40RcoAeUBvsu30jh5JxvbmezUdtyHWDsITjyY82n6Jkjk6j0sRqwU5jVeO9O4sUQxrSQrj9Os/8XdCLlm1lqgJfQvtxSfzjh3ngalg==",
+  "signature": "A8+zURCzF6L005xkK9VdmBtz6PyfO/412tMZJmIigOOCrQF6SxQmRH9S2Gs5d3S1eiFZzXV57SWBx+2Hcad6+3hC5MSH5GD/vWqBwCQRicyf7aL98GYeZO9g1o/L0rtoeyEEw5LbpI4d0i8oHgEjQ8u1YRxSSh6HYDRVRtEKgBX0v6gt1mlfxRdmegzmhGH2bQzBUEJnEiSruD7ZkPlMOx7/44Xz4Nuv4eFLYtudGlX7sndDNjOJogOJd2pgqkl2d6/jypxCLZxbRihU8Ie0DaJuMGRiKAQ20aMPpa8FgCzJXnT95MHkw3DjfK3jLweey2a4Q+8N7VbRGfrL+gO9VA==",
   "releaseName": "3.8.0：桌面客户端",
   "releaseDate": "2026-12-19",
   "full": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/KPL-Scrim-Lab-3.8.0-full.zip",
-    "sha256": "d05565e9f4fcfef40f9915b6a228c36a2edadcfc34d1cc8cdd3d1ea33e85e980",
-    "size": 195052351
+    "sha256": "b8e624a40be38a07c70b886b320e136049fa569ea424aeea135ba5ac4bcc41ee",
+    "size": 195476733
   }
 }
