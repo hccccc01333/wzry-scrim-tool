@@ -2,7 +2,7 @@
 
 训练赛截图、录屏、表格、营地链接，在本机入库、复盘、分析。
 
-- 官网：[hccccc01333.github.io/wzry-scrim-tool-site](https://hccccc01333.github.io/wzry-scrim-tool-site/)
+- 官网：[hccccc01333.github.io/wzry-scrim-tool-site](https://hccccc01333.github.io/kpl-scrim-lab-site/)
 - 安装包：[GitHub Releases](https://github.com/hccccc01333/wzry-scrim-tool/releases/latest) / [Gitee Releases](https://gitee.com/Rainfun42/wzry-scrim-tool/releases)
 - 标准买断价：**¥599 / 台**。绑定 1 台 Windows 电脑，一机一码，永久使用购买时版本。
 - 购买：通过作者指定渠道（如闲鱼）下单。付款后提供队名和软件「导入授权」页的本机申请码，由作者人工签发授权串或 `.kpllic` 文件。
