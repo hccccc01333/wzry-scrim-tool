@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "version": "3.8.0",
-  "publishedAt": "2026-12-21T17:59:42+08:00",
+  "publishedAt": "2026-12-21T19:19:55+08:00",
   "channel": "stable",
   "minVersion": "3.7.0",
   "notes": [
     "3.7 起使用新的授权方式；授权与购买入口在工作台内。",
     "**桌面客户端窗口**：双击桌面快捷方式，在同一套工作台的独立窗口中打开；页面和功能与浏览器工作台完全一致。",
-    "**买断价与试用政策**：买断标准价 ¥599/台，仅授权购买时版本；不包含后续新版本、新功能、定制开发、适配或持续维护。3.8.0 提供 7 天免费试用，首次运行自动开始、每台电脑一次，期满自动只读，购买或导入授权后恢复写入。",
+    "**买断价与试用政策**：买断标准价 ¥599/台，仅授权购买时版本；不包含后续新版本、新功能、定制开发、适配或持续维护。3.8.0 安装版从安装日期起提供 7 天免费试用，每台电脑一次，期满自动只读，购买或导入授权后恢复写入。",
     "**授权领取方式**：通过作者指定渠道（如闲鱼）付款后，提供队名与本机申请码，由作者人工签发授权文件或授权串。",
-    "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；旧版未绑定设备的授权继续可用。换电脑或重装系统需重新申请。"
+    "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；3.8 不再接受旧版不绑机授权。换电脑或重装系统需重新申请。"
   ],
   "patch": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/patch-3.8.0.zip",
-    "sha256": "12bb94484c37c6d5962757185f7399b591d09ef4081f7f371897d2a8c8572ab0",
-    "size": 60435832,
+    "sha256": "66dbeb38236f6bf85b7aeae99d8940a0537c761241c977adb20618db0365ea52",
+    "size": 60159390,
     "files": [
       {
         "path": "AI-USAGE-NOTICE.txt",
@@ -113,17 +113,17 @@
       },
       {
         "path": "clean_bundle.part01",
-        "sha256": "7ac1dfbdae08706353301dabced2bc3c891790205934deb4e8771524d74f0d14",
+        "sha256": "6c4314fdbb9817c3a384c5faa6832d2f6fbcfc6d537a30489c195bf99675745f",
         "size": 41943040
       },
       {
         "path": "clean_bundle.part02",
-        "sha256": "3899c133ab562eaefadf8ad397c404a15f4d652806528002f783665882596f18",
-        "size": 15844452
+        "sha256": "4d1d6e03bfd68225dfcccd6069b1d17fdaf5d0f79025dac2eb43878c1acd4311",
+        "size": 15749416
       },
       {
         "path": "clean_request.json",
-        "sha256": "85afb4b1ea2d71d6db75057cec13c7d86e496b62218a3e897110e5ce0ec4eb8e",
+        "sha256": "581d37c4517e41839509135d137b3edd98628fc45178c372011524b1e7fe3e9b",
         "size": 528
       },
       {
@@ -283,13 +283,13 @@
       },
       {
         "path": "license.pyc",
-        "sha256": "6b3e98369007bfe483579c198f5e0c05f017a2df30fcd086d8ed16ca4c3ab193",
-        "size": 50910
+        "sha256": "62d64a9c03836a7bc8e382418764da8ad3fd0922d6915491656377a782a8427c",
+        "size": 53056
       },
       {
         "path": "license.pyc.keep",
-        "sha256": "6b3e98369007bfe483579c198f5e0c05f017a2df30fcd086d8ed16ca4c3ab193",
-        "size": 50910
+        "sha256": "62d64a9c03836a7bc8e382418764da8ad3fd0922d6915491656377a782a8427c",
+        "size": 53056
       },
       {
         "path": "license_api.pyc",
@@ -310,26 +310,6 @@
         "path": "license_ledger.pyc.keep",
         "sha256": "6c6e5c32608008d8cc656a5215e14818dae384d861d0574e7e27061a2422dcdf",
         "size": 6793
-      },
-      {
-        "path": "license_nowpay.pyc",
-        "sha256": "a79ff993f3f2d98b0cc7d680f43a224d0f1568a6f00e1b99b21bb4f3e358ed89",
-        "size": 29408
-      },
-      {
-        "path": "license_nowpay.pyc.keep",
-        "sha256": "a79ff993f3f2d98b0cc7d680f43a224d0f1568a6f00e1b99b21bb4f3e358ed89",
-        "size": 29408
-      },
-      {
-        "path": "license_purchase.pyc",
-        "sha256": "fae1bce7e6ca974f6a653c22018014c578423e21e95251e8debeda5b22a11ac0",
-        "size": 26704
-      },
-      {
-        "path": "license_purchase.pyc.keep",
-        "sha256": "fae1bce7e6ca974f6a653c22018014c578423e21e95251e8debeda5b22a11ac0",
-        "size": 26704
       },
       {
         "path": "lineup_tags.pyc",
@@ -362,16 +342,6 @@
         "size": 2191
       },
       {
-        "path": "nowpay_direct.pyc",
-        "sha256": "8814d0c46060bde9090526c65022c7c38abfea21a6e399d2c513055279604621",
-        "size": 44653
-      },
-      {
-        "path": "nowpay_direct.pyc.keep",
-        "sha256": "8814d0c46060bde9090526c65022c7c38abfea21a6e399d2c513055279604621",
-        "size": 44653
-      },
-      {
         "path": "opponent_identity.pyc",
         "sha256": "c89caa692571d25ca6d1f106d47e42963615f900719646aba0168368dc98e3f1",
         "size": 16723
@@ -380,11 +350,6 @@
         "path": "opponent_identity.pyc.keep",
         "sha256": "c89caa692571d25ca6d1f106d47e42963615f900719646aba0168368dc98e3f1",
         "size": 16723
-      },
-      {
-        "path": "payment_config.json",
-        "sha256": "f69af33260e5845474d6df9dd4a1984a24a167635c1a2e019de915949fbeea3e",
-        "size": 28
       },
       {
         "path": "peak_crawl.pyc",
@@ -448,13 +413,13 @@
       },
       {
         "path": "scripts/make_release.pyc",
-        "sha256": "902351cd266e3b87f578ec17418f75cc9a857aad1aa7b13c05000d489347bab8",
-        "size": 83591
+        "sha256": "64a624cb442c2b86db70bed8a70d31486d281665dfdbbd34a04711d53c9ccb45",
+        "size": 83821
       },
       {
         "path": "scripts/make_release.pyc.keep",
-        "sha256": "902351cd266e3b87f578ec17418f75cc9a857aad1aa7b13c05000d489347bab8",
-        "size": 83591
+        "sha256": "64a624cb442c2b86db70bed8a70d31486d281665dfdbbd34a04711d53c9ccb45",
+        "size": 83821
       },
       {
         "path": "scripts/sync_new_heroes.pyc",
@@ -473,13 +438,13 @@
       },
       {
         "path": "server.pyc",
-        "sha256": "10682634cce32ea24369443948a5b4ac37cdbd28aeb8ef80d78a04581ee5d12c",
-        "size": 331100
+        "sha256": "72bc1588b0e3f6d26f2cf882b35d37495398a8df1a4ca18be5553f8d2d8ee171",
+        "size": 330819
       },
       {
         "path": "server.pyc.keep",
-        "sha256": "10682634cce32ea24369443948a5b4ac37cdbd28aeb8ef80d78a04581ee5d12c",
-        "size": 331100
+        "sha256": "72bc1588b0e3f6d26f2cf882b35d37495398a8df1a4ca18be5553f8d2d8ee171",
+        "size": 330819
       },
       {
         "path": "studio_api.pyc",
@@ -668,8 +633,8 @@
       },
       {
         "path": "v3/public/datapack-page.js",
-        "sha256": "43f2c5890e007b2b8b50b105669e48229127c56dd74f2ff79455df3054379f26",
-        "size": 23969
+        "sha256": "ecd4a8e5766bf1f3717e28731b9c25e742f8d98dede2c58b6c9bc5eef22ac475",
+        "size": 24011
       },
       {
         "path": "v3/public/datapack-panel.css",
@@ -758,8 +723,8 @@
       },
       {
         "path": "v3/public/license-banner.js",
-        "sha256": "6d1c68d2fdae7dfc8ab1dcadccb7954abbc8e54fc69112674a38aeb9ec0f82d1",
-        "size": 48394
+        "sha256": "1b4e28d35d77949e80b7495e57d1f5787cce8d19207c81ee3cb9a7072eb2ba39",
+        "size": 34867
       },
       {
         "path": "v3/public/line-rhythm.css",
@@ -825,11 +790,6 @@
         "path": "v3/public/modules/metrics-engine.js",
         "sha256": "5774c5f241c75c36af5d9432201c964ee23fd18d615fe045dc9e64d5aadc415e",
         "size": 36670
-      },
-      {
-        "path": "v3/public/nowpay-purchase.js",
-        "sha256": "cb70ae59ff4b315862fa4d7709283b78a270d5c0a6f7294c9d03dc876736b029",
-        "size": 24808
       },
       {
         "path": "v3/public/onboarding.css",
@@ -953,8 +913,8 @@
       },
       {
         "path": "v3/public/support/README.md",
-        "sha256": "3cc8edf984a4bd46b2003fb478b74b23d40e8ed91206e77a54f1d46644bc5812",
-        "size": 1325
+        "sha256": "847da9f9a66e6d8ab6ce255ca58b29224c49e6e1900ab1008149e4feeef5ae98",
+        "size": 1389
       },
       {
         "path": "v3/public/team-bp-analysis.css",
@@ -1047,16 +1007,6 @@
         "size": 338
       },
       {
-        "path": "webpay.pyc",
-        "sha256": "7ba3e5f089767be3aee959f6c0ce70b35127ffc4ab66d45e1bb9f66730db562b",
-        "size": 96451
-      },
-      {
-        "path": "webpay.pyc.keep",
-        "sha256": "7ba3e5f089767be3aee959f6c0ce70b35127ffc4ab66d45e1bb9f66730db562b",
-        "size": 96451
-      },
-      {
         "path": "workbench_api.pyc",
         "sha256": "5f1b7a544f4e84193f8b854c1aaad392304f9ceb13b54b088604fb7ed72b9970",
         "size": 4010
@@ -1103,12 +1053,9 @@
       "license.py",
       "license_api.py",
       "license_ledger.py",
-      "license_nowpay.py",
-      "license_purchase.py",
       "lineup_tags.py",
       "match_facts.py",
       "module_loader.py",
-      "nowpay_direct.py",
       "opponent_identity.py",
       "peak_crawl.py",
       "replay_timeline_build.py",
@@ -1126,17 +1073,16 @@
       "update_client.py",
       "v3/deep_analysis.py",
       "v3/serve.py",
-      "webpay.py",
       "workbench_api.py",
       "workspace_store.py"
     ]
   },
-  "signature": "fZpVnBEZQduVVwv6J3iNke+CWWf7bFzpXh/J4vkONO1QRKCaKAm4vzoP8k4vANJH9EU6+e4hcTwPQL76Vkz4t48VyzvNQmLeO6Zf3IooILXXcNvSZavZfLBKQ/bNrAe4Xmy5Uc/jdSYXyZHPxP5K1f9rYom+n0CZLk4WmjVmZlFAOborAbMFiNkEylQNMXHdSvsoKbuQcBJ70eo7EHkBSvV5y+1GTdQM0YQYFUbnfHWliDGLX7H42RP/p7QglzeUnwxTjoEumek5jVRurteAaSCjlnDO/dAMq82XbCF7KkVVKDWORFroMFgwXPiJZPPSRzLGximOQgSlygw7EG6wmg==",
+  "signature": "aWlkarubx3d1dn7tLCX6lkF3RHw5h8bUfTqLSUEdfN7MGq6heq4hMY2x4RfqAPcsC4zU6QBDBEDDn8QLf9vvTDiQxAB5N9+uU9fxVwvdlGlZoLjDUoLiQ2Lq3cC8YFL5GHIilKeiMUGURVOeckNfdmpLrlg1arQI0nLGFnoXkntfoa35yt1Nzcg7HV3r3cT7QHeVhHNVJ2VTupKN3PEFWSEDH0HKK6D2fl17wNj6YqCFqUBH40RcoAeUBvsu30jh5JxvbmezUdtyHWDsITjyY82n6Jkjk6j0sRqwU5jVeO9O4sUQxrSQrj9Os/8XdCLlm1lqgJfQvtxSfzjh3ngalg==",
   "releaseName": "3.8.0：桌面客户端",
   "releaseDate": "2026-12-19",
   "full": {
     "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/KPL-Scrim-Lab-3.8.0-full.zip",
-    "sha256": "1b1f4778e6f9e0a283caa087cae4be89256dfe8df3067399cbb8878ed9b2278e",
-    "size": 195147575
+    "sha256": "d05565e9f4fcfef40f9915b6a228c36a2edadcfc34d1cc8cdd3d1ea33e85e980",
+    "size": 195052351
   }
 }
