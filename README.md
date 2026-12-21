@@ -1,9 +1,10 @@
-# 王者荣耀赛训工具 · Windows 版 3.8.0
+﻿# 王者荣耀赛训工具 · Windows 版 3.8.0
 
 训练赛截图、录屏、表格、营地链接，在本机入库、复盘、分析。
 
-- 官网：[hccccc01333.github.io/wzry-scrim-tool-site](https://hccccc01333.github.io/kpl-scrim-lab-site/)
+- 官网：[hccccc01333.github.io/kpl-scrim-lab-site](https://hccccc01333.github.io/kpl-scrim-lab-site/)
 - 安装包：[GitHub Releases](https://github.com/hccccc01333/wzry-scrim-tool/releases/latest) / [Gitee Releases](https://gitee.com/Rainfun42/wzry-scrim-tool/releases)
+- **7 天免费试用**：3.8.0 首次运行自动开始，每台电脑一次，试用期内写功能全开；试用期满后转为只读，已有数据可查看/导出，购买或导入授权后恢复写入。
 - 标准买断价：**¥599 / 台**。绑定 1 台 Windows 电脑，一机一码，永久使用购买时版本。
 - 购买：通过作者指定渠道（如闲鱼）下单。付款后提供队名和软件「导入授权」页的本机申请码，由作者人工签发授权串或 `.kpllic` 文件。
 - 买断不包含：后续新版本、新功能、定制开发、专项适配、培训、驻场或持续维护。当前版本中影响基本使用的明确缺陷可反馈，作者视情况处理，不承诺修复时限。新需求须另行报价，确认付款后再排期。
@@ -20,3 +21,4 @@
 ## 问题反馈
 
 在 GitHub Issues 里贴错误码、复现步骤和诊断信息；不要发送对局数据、选手姓名或账号。
+
