@@ -1,26 +1,23 @@
 {
   "schema": 1,
-  "version": "3.8.0",
-  "publishedAt": "2026-12-22T11:06:20+08:00",
+  "version": "3.8.01",
+  "publishedAt": "2026-12-22T13:21:09+08:00",
   "channel": "stable",
   "minVersion": "3.7.0",
   "notes": [
     "3.7 起使用新的授权方式；授权与购买入口在工作台内。",
-    "**桌面客户端窗口**：双击桌面快捷方式，在同一套工作台的独立窗口中打开；页面和功能与浏览器工作台完全一致。",
-    "**买断价与试用政策**：买断标准价 ¥599/台，仅授权购买时版本；不包含后续新版本、新功能、定制开发、适配或持续维护。3.8.0 安装版从安装日期起提供 7 天免费试用，每台电脑一次，期满自动只读，购买或导入授权后恢复写入。",
-    "**授权领取方式**：通过作者指定渠道（如闲鱼）付款后，提供队名与本机申请码，由作者人工签发授权文件或授权串。",
-    "**一机一码**：3.8.0 起新授权绑定购买电脑的申请码，本机同一份文件只能导入一次；3.8 不再接受旧版不绑机授权。换电脑或重装系统需重新申请。",
-    "**界面阅读与工作流优化**：重做「本期重点发现」卡片、标签检索/单局筛选、采集页对局审查与缺失值审查；优化大场列表、总览、选手执行结论、跨场分析分区切换、同分路对比、每日装备页与教练档案；升级赛后笔记工作区（搜索/置顶/模板/标签/复制/字数）。",
-    "**教练档案分析细化**：增加胜率与近 5 场战绩、教练自身蓝红方样本、教练自身禁用榜与本队常用英雄命中率、教练自身英雄池及集中度、全样本分路对位差值、可复核的教练风格判断；样本不足时明确提示。顶部新增「本教练速读」。",
-    "**赛后笔记排版**：日期徽章改为横向「11月25日 + 年份」，短笔记不再保留空白顶栏，日期/正文/操作更紧凑。",
-    "**单局地图视图切换**：热区面板新增「路径 / 热力 / 叠加」切换，路径只显示走位线与当前点，热力只显示停留格子，保留默认叠加；图例与说明随视图联动。",
-    "**单局地图底图**：地图背景由代码示意图替换为去除英雄头像/防御塔标记的王者峡谷真实小地图底图，位置坐标与 BUFF 数据点保持不变。",
-    "**防破解加固**：`license.py`、`entitlement.py`、`update_client.py`、`license_api.py` 改为 Cython 原生编译（`.pyd`），发布包不再携带对应 `.pyc`；发布包仍不含源码。"
+    "**版本链切换**：3.8.0 正式版之后的补丁统一用 3.8.01，避免同版本号覆盖发布导致旧买家收不到更新；旧 3.8.0 客户端可沿更新通道升级。",
+    "**学生旧稳定版口径**：现行 3.8.01 不提供学生免费授权；学生/高校审核通过后实际提供更旧稳定的 3.6.2 安装包；3.6.22 是历史上最后一个公开发布的免费版本，已停止公开分发，已分发副本继续按原 AGPL-3.0-or-later 有效。",
+    "**单局地图底图**：精修王者峡谷真实小地图底图中的残留图标痕迹，保留路径 / 热力 / 叠加视图；坐标与 BUFF 点位口径不变。",
+    "**启动公告**：缩短 3.8.01 公告文案，仅保留试用、买断、学生旧稳定版三条关键信息。",
+    "**教练档案提示**：当前只有一位教练有队伍归属时，明确提示排名与对照为 1/1，补齐其他战队归属后生效。",
+    "**前端缓存与文案**：更新前端模块缓存戳；官网和当前说明同步 3.8.01、真实小地图、赛后笔记与教练档案分析。",
+    "**回归基线**：清理旧的 UI 回归脚本并保持与当前界面一致。"
   ],
   "patch": {
-    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/patch-3.8.0.zip",
-    "sha256": "436d562c0fdda8d6e3780cbb11d65bc59e4d2548f076f28efc40899c598fc76c",
-    "size": 61746968,
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.01/patch-3.8.01.zip",
+    "sha256": "118bcb383f52e36284ea150393bfb39af53521b296d122c38add9686fe3f7472",
+    "size": 61746531,
     "files": [
       {
         "path": "AI-USAGE-NOTICE.txt",
@@ -79,13 +76,13 @@
       },
       {
         "path": "announcement.pyc",
-        "sha256": "c08d29ce24f8c5dde7258ba32237fc1aa711050ea9490313b81bca0e05002bfa",
-        "size": 8540
+        "sha256": "68db5165eb0bace0e2a9a6e929068260b312f5911b14ff704fa8d13cef3e3131",
+        "size": 8215
       },
       {
         "path": "announcement.pyc.keep",
-        "sha256": "c08d29ce24f8c5dde7258ba32237fc1aa711050ea9490313b81bca0e05002bfa",
-        "size": 8540
+        "sha256": "68db5165eb0bace0e2a9a6e929068260b312f5911b14ff704fa8d13cef3e3131",
+        "size": 8215
       },
       {
         "path": "bp_facts.pyc",
@@ -119,18 +116,18 @@
       },
       {
         "path": "clean_bundle.part01",
-        "sha256": "388a0bc675d60f883ab73c886c22c33fa852bb871ebf401a9887ecdd4d41742f",
+        "sha256": "44617a87044c706b74f25c86e675b63fec6f0afa59d65d887ffa74e2f3c19cb1",
         "size": 41943040
       },
       {
         "path": "clean_bundle.part02",
-        "sha256": "24ce2f562141bc1111c8e6582e7332958a27bf7a7cc4216c10cd45c42e1ef784",
-        "size": 16567226
+        "sha256": "c699806c6a0f8530f96f8b567f80973fe606065594d9db2f818d6424a65c089f",
+        "size": 16567480
       },
       {
         "path": "clean_request.json",
-        "sha256": "9c93433d5212d8635ac847e26df24a42568a4489cd9f17b056b1a6c6b1c1162c",
-        "size": 528
+        "sha256": "8b7d2954e4d163d0708fa2d7919313953a151e37d7208e0e6734012ca888844c",
+        "size": 529
       },
       {
         "path": "counter_chain.pyc",
@@ -404,13 +401,13 @@
       },
       {
         "path": "scripts/make_release.pyc",
-        "sha256": "eedf9d122a1ef136828bea4af558e5d2caf9b57131030e03ac2e86c5536bab21",
-        "size": 95264
+        "sha256": "1e65330abfa2f640d6d3bfe02bbfa337db0d1cd85a32ea78fc76261b0c92ec3f",
+        "size": 95352
       },
       {
         "path": "scripts/make_release.pyc.keep",
-        "sha256": "eedf9d122a1ef136828bea4af558e5d2caf9b57131030e03ac2e86c5536bab21",
-        "size": 95264
+        "sha256": "1e65330abfa2f640d6d3bfe02bbfa337db0d1cd85a32ea78fc76261b0c92ec3f",
+        "size": 95352
       },
       {
         "path": "scripts/sync_new_heroes.pyc",
@@ -519,8 +516,8 @@
       },
       {
         "path": "v3/public/app.js",
-        "sha256": "13b2e026d3f7a75abe6eea7b94ac4193ca78c7848f0c7fed80bea7d3f05a4716",
-        "size": 331980
+        "sha256": "6f3ce3c85b6ecf7b881328cb3ff9e826714e3bd8adb205f3d6233aba8a28de49",
+        "size": 331977
       },
       {
         "path": "v3/public/archive-ledger.css",
@@ -544,8 +541,8 @@
       },
       {
         "path": "v3/public/biggame-page.js",
-        "sha256": "cd0680779419d3530d5a5a2f8c2f935615d0b77f0b1d7d36f4c95ec69efd60d1",
-        "size": 61553
+        "sha256": "70e3525a0c181c008a48926c52e141afe15056a3cb3de6edc650a1b8bc8dcc4c",
+        "size": 61551
       },
       {
         "path": "v3/public/biggame.css",
@@ -574,8 +571,8 @@
       },
       {
         "path": "v3/public/coach-viz.js",
-        "sha256": "4fc411e7a1523574b2c2b45d684877e7c64c5e25b8147111232f8883e65fd777",
-        "size": 88510
+        "sha256": "25a8d93f7972f5f1978da93e6c0c14a4806168a6b5d6640c84bcb56f6999ace1",
+        "size": 89395
       },
       {
         "path": "v3/public/combo-pool.css",
@@ -664,8 +661,8 @@
       },
       {
         "path": "v3/public/features.js",
-        "sha256": "2aeb61c814aed4708efae44b0cf1899491ea79d9e643e0511a1b81bb2124bde9",
-        "size": 312708
+        "sha256": "0f0ef691707cdd9fbb92ad7d0ca8605e6439ac7ed83bae6d3b2eba29afc7107e",
+        "size": 312736
       },
       {
         "path": "v3/public/grade-rules.css",
@@ -679,8 +676,8 @@
       },
       {
         "path": "v3/public/help-content.js",
-        "sha256": "524bc8517007d28e1897cf493f55de005d543244dccbc95620933c46179145d2",
-        "size": 131266
+        "sha256": "e613ef20a53270e1c941091873612d63b68b3c8141bf2689ea429baa7657df7a",
+        "size": 131267
       },
       {
         "path": "v3/public/hero-compare.js",
@@ -689,8 +686,8 @@
       },
       {
         "path": "v3/public/index.html",
-        "sha256": "dda508243274bcb9dfa73bdedc3e470d5d164d4f51d442413ba80edd712da323",
-        "size": 6485
+        "sha256": "a322f70dab19fd9bab207af9cb622df813ba02df51e51eb1c50ed9b5d2881320",
+        "size": 6483
       },
       {
         "path": "v3/public/interface.css",
@@ -709,8 +706,8 @@
       },
       {
         "path": "v3/public/license-banner.js",
-        "sha256": "1b4e28d35d77949e80b7495e57d1f5787cce8d19207c81ee3cb9a7072eb2ba39",
-        "size": 34867
+        "sha256": "af28c8a5863076770914f3490fe3ebf0d1740b9e9b28c0afd27e4d63fd7e2a62",
+        "size": 34868
       },
       {
         "path": "v3/public/line-rhythm.css",
@@ -834,8 +831,8 @@
       },
       {
         "path": "v3/public/players-page.js",
-        "sha256": "3b3659248f2bd1eb0500bc08541982e9aee85d1822a5d79a1b8c166f3f3fb954",
-        "size": 104428
+        "sha256": "96a4d0574a71d3c59fcfb6370122e866c9464eee0dfb46cbc1f2c1e76887bcff",
+        "size": 104429
       },
       {
         "path": "v3/public/profiles.css",
@@ -904,8 +901,8 @@
       },
       {
         "path": "v3/public/support/README.md",
-        "sha256": "847da9f9a66e6d8ab6ce255ca58b29224c49e6e1900ab1008149e4feeef5ae98",
-        "size": 1389
+        "sha256": "e776bca5b9e6aeaa7107c0f6e2599705f27db9d0d5c72c485b5a14f7ba3c60df",
+        "size": 1780
       },
       {
         "path": "v3/public/team-bp-analysis.css",
@@ -934,8 +931,8 @@
       },
       {
         "path": "v3/public/team-dossier.js",
-        "sha256": "f15a2e3ba969646681f8e0f6f32021ab7ae6b8af41d4c780c7807d4ca5f7c839",
-        "size": 119489
+        "sha256": "6674182fb7ec9bdea59e95a985708dffef4ae7babb22800e17247da5008bd40f",
+        "size": 119504
       },
       {
         "path": "v3/public/team-hero-insight.js",
@@ -999,8 +996,8 @@
       },
       {
         "path": "version.py",
-        "sha256": "847b6d009241595d5dbbf00e14d0cc44300745fb7bf7fe26ff3c8fb5d9a8e06c",
-        "size": 338
+        "sha256": "f9e7e249dabff90ac9b7dc3f335b24d70a9cad0910ccc1159e81f65bbba2c08f",
+        "size": 340
       },
       {
         "path": "workbench_api.pyc",
@@ -1081,12 +1078,12 @@
       "workspace_store.py"
     ]
   },
-  "signature": "AwkaORwLubqR1qGgwbb4GFqTAnwgMqSL1BCFtcIsJrFVvrG3OPjarBgyvVQbuQ2veZchon3Pucpj/kUTmAeYJYQxtNWyIAsDp2W8QmWlDr29vunCKlIrO4BLjm34auhsCj1c0lxAeW07fCN2a87VnVBDAY39tJ2sw46/FMmRe90qJ8R0A9y0nE7Us2m5ECrw4K15j5RBjzjsjBYtGaly5MffWrVMfmEzdmFOd2nIrTp9uZNyR6/TuTphDl2A+Kr4YFGQdEr67Pnwrry/ICIaciEQInjN3Z+vmsMFjEtK18WUIxNbuJhK7c+fziDOCSTF3SNftHS8T2yFsSgIgcFuTg==",
-  "releaseName": "3.8.0：桌面客户端",
-  "releaseDate": "2026-12-19",
+  "signature": "OkAWmy+rOz+Dva1p9mqGWclS6Y/y9yNnqxHRvsSag9/skLnc1762bArcJzOl9F1Ey6my7SfFkX0ubL8U3xr+3fhQGinesuhdbtqRYZz/BFTIBE38D+3Z2ujcTJMmaRKzcnNJaHS9BvIDvLeLq4S3JTh4zPcJtrbH9TrfCL7PUTHT7X5CtPoZY+9Jvpt1NyltzzI6uU6Y2kKCa+RVmEWgG+cQ07JsnfgkR17c9A8/KKRyzNoHohWbGj5ShFxVQjXNtw30I+48+MNW9zo8hcqezA6buG/d37gG5OW8xaAnNriLuVpVjuSKcG88Z1xH5oxHjDSOWFqHG7mUjGiwNbEBCQ==",
+  "releaseName": "3.8.01：桌面客户端",
+  "releaseDate": "2026-12-22",
   "full": {
-    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.0/KPL-Scrim-Lab-3.8.0-full.zip",
-    "sha256": "32ac61be53f8f7d73ea95fda32e1b8f6cfbfed080a40713aafae92c1cccb275c",
-    "size": 195871802
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.8.01/KPL-Scrim-Lab-3.8.01-full.zip",
+    "sha256": "f7e6448066a749c0626c254f64e3beb5b930899834a0475ed7f827a48bbc1c9c",
+    "size": 195871286
   }
 }
