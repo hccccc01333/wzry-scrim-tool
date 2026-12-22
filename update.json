@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "3.9.0",
-  "publishedAt": "2026-12-22T15:01:48+08:00",
+  "version": "3.9.00",
+  "publishedAt": "2026-12-22T16:35:19+08:00",
   "channel": "stable",
   "minVersion": "3.7.0",
   "notes": [
@@ -13,9 +13,9 @@
     "**更新安全修复**：清装包/`clean_request.json` 改为只在构建内存中作为补丁载荷，不再落盘源码根目录；源码检出实例即使没有 `KPL_DATA_DIR` 覆盖也会跳过清装。修复了构建后源码目录被闭源更新包误覆盖的问题。"
   ],
   "patch": {
-    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.9.0/patch-3.9.0.zip",
-    "sha256": "763acc0e9857f6b0f857a5555e26c053a3cae965003ea5a586e484cffc59cfcd",
-    "size": 62028035,
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.9.00/patch-3.9.00.zip",
+    "sha256": "9de4360bb152f3c6663028347be7dabdf06e9f5aefbadc5bc7089ddd9930ddcb",
+    "size": 62028012,
     "files": [
       {
         "path": "AI-USAGE-NOTICE.txt",
@@ -74,13 +74,13 @@
       },
       {
         "path": "announcement.pyc",
-        "sha256": "30f378d8882036e920f0603ee12dea7c1250e677c22f48f3a798d74041dcb8ac",
-        "size": 8402
+        "sha256": "31f0fdf1088eeebc8f66e06cdf10140fae58d0ca2e0b03a8de2bbfb636cb4611",
+        "size": 8475
       },
       {
         "path": "announcement.pyc.keep",
-        "sha256": "30f378d8882036e920f0603ee12dea7c1250e677c22f48f3a798d74041dcb8ac",
-        "size": 8402
+        "sha256": "31f0fdf1088eeebc8f66e06cdf10140fae58d0ca2e0b03a8de2bbfb636cb4611",
+        "size": 8475
       },
       {
         "path": "bp_facts.pyc",
@@ -114,18 +114,18 @@
       },
       {
         "path": "clean_bundle.part01",
-        "sha256": "2fb5e44042eafa17329f6fe35e44b2e1ae3420f9c029277e6238015287120a4a",
+        "sha256": "7f7ece971c7177b02e3138c3c47cf1a5b22fac884be21ce16de269e2091213d1",
         "size": 41943040
       },
       {
         "path": "clean_bundle.part02",
-        "sha256": "b3288bccc34d7db00010d71010d5091c099cd55df3e823b8baeb2c22533d5172",
-        "size": 16672927
+        "sha256": "b058da0ea55fc62419da7d09f1545be54fa972e5fe1c3b2501dd4e7433bc3364",
+        "size": 16672932
       },
       {
         "path": "clean_request.json",
-        "sha256": "35a7b6781b11847c6b340b6cf9c6d2126a68ff56de5525f784836e08f27457d2",
-        "size": 511
+        "sha256": "dbf7b512fa49f5ae2a61838c49406bad902b662da8f092427e717bfb3d89241b",
+        "size": 512
       },
       {
         "path": "counter_chain.pyc",
@@ -429,13 +429,13 @@
       },
       {
         "path": "scripts/make_release.pyc",
-        "sha256": "c85864568390e22a4c29bf410c5c48c67146c61ae95f46e984ab05d862002bd6",
-        "size": 95407
+        "sha256": "c0c0a9f2e390bfe3a79f011ebfc3d004ca6d83c74403e92787c3146b8a10e447",
+        "size": 95409
       },
       {
         "path": "scripts/make_release.pyc.keep",
-        "sha256": "c85864568390e22a4c29bf410c5c48c67146c61ae95f46e984ab05d862002bd6",
-        "size": 95407
+        "sha256": "c0c0a9f2e390bfe3a79f011ebfc3d004ca6d83c74403e92787c3146b8a10e447",
+        "size": 95409
       },
       {
         "path": "scripts/sync_new_heroes.pyc",
@@ -704,8 +704,8 @@
       },
       {
         "path": "v3/public/help-content.js",
-        "sha256": "9e2632bfc4a4f95dfde52d050d6987486a7dfddafb11206a4e8f217d7ca0c407",
-        "size": 144452
+        "sha256": "22c692cb2f1a76220119bae259c0d15d012101eaffb874b50c75c89a0c448619",
+        "size": 144453
       },
       {
         "path": "v3/public/hero-compare.js",
@@ -734,8 +734,8 @@
       },
       {
         "path": "v3/public/license-banner.js",
-        "sha256": "51498d22bb62b7a2cb9968fa1cb94397c22d09f6edd9ceb427b4fc151437857e",
-        "size": 34867
+        "sha256": "1d5a7e92041e60333b80801d01673bb6dcc11cd5d47db2a5cf6bfb7bef8388d3",
+        "size": 34121
       },
       {
         "path": "v3/public/line-rhythm.css",
@@ -939,8 +939,8 @@
       },
       {
         "path": "v3/public/support/README.md",
-        "sha256": "a82875faa23e36cfa628d829369fa2a9692f3a767ce35f887ab1a3416725a452",
-        "size": 1777
+        "sha256": "08adbef54945268c97cc110cf16acd9d64c007b76a096a6c0d34d2dc1f93878c",
+        "size": 1780
       },
       {
         "path": "v3/public/team-bp-analysis.css",
@@ -1034,8 +1034,8 @@
       },
       {
         "path": "version.py",
-        "sha256": "3a1771cf3b3788ceffb7ee43f236a2c0526755bba0607e0674ec51767516ebd6",
-        "size": 344
+        "sha256": "5b8a94b46e109d2378c26aebb703da99892aeee2b9ae8658911dec8cfc1f5405",
+        "size": 336
       },
       {
         "path": "workbench_api.pyc",
@@ -1119,12 +1119,12 @@
       "workspace_store.py"
     ]
   },
-  "signature": "XSxOmKYQ68GFYRU8nymE28sz+8IlbaOt2EXYcs7WUEhSUDSnToDKDAjidAJoXoKdDsKFVP9uYgewJ9nfBaaPx1e8AMI6AbaG2MMMUWAW5ppd3PfUOWeBHiVdDWSCA/VN8YuN2zp3ZnQCSRpD/2F2u9XVp8A7eAZszWOx4tWDU25afEoLmJ6faAQSSepkp6xbcvx6GmOKqu4hZEhDStLlq0NkFwjRU+Tn8eO+ibfSZ3VmAiRj5jL2nFCWzOrJ3HMcl2xCOgrv+XqjzKxCS3JhKrNc/dqkayBuIbENkPznqba5VZoU8koOG+j7jBFqhwZlk4QpaO80Xkf5Xwxk9KaqFg==",
-  "releaseName": "3.9.0：赛训数据工作台",
+  "signature": "Ek2Kxl5b/celUE6dRbT92biA0q5AngtZkcoOJFsScXuwuDt8Glyj80I5X/MkYuMDsXgHaB4zru/gsYjtsli75eFSgoh/0uhhguDhMKFkTKI8TLs6oULEc7Zsp17RwJSQiQsE+Orw2BnZ7ru2oHFwmMohX/SJjcRqsHOnO0r+r5ijHK5o8mND/huOytxThrW1j0gvqMRZPlkJR1YfmvhLUOKENBIRR/29JgrAlvteabrtdIfjESJyqnEu0kjQHjyjIRYYwcAN+eFpM/K4s6h8ObcPa51FaORjPHZj3j/dvFhhsnqNVVCikzaa2WTjYspC3s+2DspcfEgetjGTM6vUvw==",
+  "releaseName": "3.9.00：赛训数据工作台",
   "releaseDate": "2026-12-22",
   "full": {
-    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.9.0/KPL-Scrim-Lab-3.9.0-full.zip",
-    "sha256": "8e26f0c71e752d70f57158c23baffea924392621096c1db9c91930fc032932aa",
-    "size": 195977067
+    "url": "https://github.com/hccccc01333/wzry-scrim-tool/releases/download/v3.9.00/KPL-Scrim-Lab-3.9.00-full.zip",
+    "sha256": "2d8e30f05daffa3913f0ec5e4da6c6169511a97fc009f911b5be6c0c6244ecee",
+    "size": 195977081
   }
 }
